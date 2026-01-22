@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Poppins', sans-serif;
+}
+.home {
+  background-image: url(images/banner-bg.png);
+  height: auto;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* background-color: green; */
+}
+.home .navbar {
+  height: 10vh;
+  width: 100%;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.home .navbar .logo {
+  margin-right: 100px;
+}
+.home .navbar ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 50px;
+  list-style-type: none;
+}
+.home .navbar ul a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+.home .navbar button {
+  font-size: 20px;
+  padding: 10px;
+  background-color: transparent;
+  border: none;
+  color: white;
+}
+.home .navbar button:hover {
+  color: red;
+  transition: color 1s ease;
+}
+#navbar-search-icon {
+  font-size: 30px;
+  color: white;
+}
+#navbar-search-icon:hover {
+  color: red;
+  transition: color 1s ease;
+}
+.home .navbar ul a:hover {
+  color: red;
+  transition: color 1s ease;
+}
+.coffee-shop {
+  height: 85vh;
+  width: 70%;
+  /* background-color: grey; */
+  display: flex;
+  flex-direction: column; 
+  justify-content: space-between;
+}
+.coffee-shop H1 {
+  margin-top: 80px;
+  color: white;
+  font-size: 90px;
+  font-weight: 800;
+  line-height: 90px;
+}
+.coffee-shop .barrer-text {
+  color: white;
+  font-size: 20px;
+  margin-top: 30px;
+  /* font-weight: 100; */
+}
+.coffee-shop .buttom-main {
+  /* margin-top: 60px; */
+  display: flex;
+  gap: 10px;
+}
+.coffee-shop .buttom-main button {
+  height: 60px;
+  font-size: 20px;
+  width: 200px;
+  border-radius: 5px;
+  color: black;
+  border: none;
+}
+.coffee-shop .buttom-main button:hover {
+  color: white;
+  background-color: red;
+  transition: background-color 1s ease;
+  transition: color 0.5s ease;
+}
+.coffee-shop .arrow-button {
+  /* background-color: pink; */
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 3px;margin-bottom: 1px;
+}
+.coffee-shop .arrow-button a {
+  text-decoration: none;
+}
+.coffee-shop .arrow-button .arrow-left {
+  height: 65px;
+  width: 70px;
+  background-color: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #3b3b3b;
+}
+.coffee-shop .arrow-button .arrow-left:hover {
+  color: white;
+  transition: color 1s ease;
+  background-color: red;
+  transition: background-color 1s ease;
+}
+.coffee-shop .arrow-button .arrow-right {
+  height: 65px;
+  width: 70px;
+  background-color: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #3b3b3b;
+}
+.coffee-shop .arrow-button .arrow-right:hover {
+  color: white;
+  transition: color 1s ease;
+  background-color: red;
+  transition: background-color 1s ease;
+}
+.about {
+  height: 50vh;
+  width: 100%;
+  /* background-color: palegreen; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+.about .about-text {
+  height: 100%;
+  width: 35%;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.about .about-image {
+  height: 100%;
+  width: 40%;
+  /* background-color: red; */
+}
+.about .about-text h1 {
+  font-size: 40px;
+  color: #3b3b3b;
+  font-weight: 800;
+  /* background-color: gray; */
+  padding-top: 10px;
+  word-spacing: 0.5px;
+  letter-spacing: normal;
+}
+.about .about-text span {
+  font-size: 36px;
+  color: #3b3b3b;
+  padding-top: 20px;
+}
+.about .about-text p {
+    padding-top: 30px;
+     width: 95%;
+     font-size: 22px;
+     color: #3b3b3b 
+}
+.about .about-image {
+  background-image: url(images/about-img.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.about .about-text .read-button{
+    margin-top: 25px;
+height: 50px;
+width: 170px;
+font-size: 20px;
+color: red;
+border-radius: 5px;
+border: 1px solid red;
+}
+.about .about-text .read-button:hover{
+   color: #3b3b3b;
+   transition: color 1s ease;
+   border-color: #3b3b3b;
+      transition: border-color 0.3s ease;
+}
+.coffees{
+    height: 70vh;
+    width: 100%;
+    background-color: goldenrod;
+    margin-top: 100px;
+}
+.coffees h1{
+    height: 10vh;
+    width: 100vw;
+    background-color: paleturquoise;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3b3b3b;
+    font-size: 38px;
+    font-weight: 800;
+}
+.coffees .slider{
+    height: 70vh;
+    width: 100%;
+    background-color: papayawhip;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.coffees .slider .slider-box{
+    height: 100%;
+    width: 20%;
+    background-color: red; 
+}

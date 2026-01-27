@@ -9,7 +9,7 @@
 .home {
   background-image: url(images/banner-bg.png);
   height: 100vh;
-  width: 100%;
+  width: 100vw;
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -18,20 +18,28 @@
   align-items: center;
   /* background-color: green; */
 }
-#navbar{
-background-color: red !important;
+.bg-img{
+  background-image: url(images/banner-bg.png);
 }
  .navbar {
   height: 10vh;
   width: 100%;
-  /* background-color: red; */
-  background-image: url(images/banner-bg.png) ;
 background-size: cover;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 40px;
 }
+@media (max-width:1200px) {
+  .navbar{
+    width: 700px;
+  }
+  .navbar ul a{
+   display: none;
+  }
+  
+}
+
 .navbar .logo {
   margin-right: 100px;
 }
@@ -474,10 +482,11 @@ background-color: red;
   background-size: contain;
 }
 .Blog .blog-main .blog-content-data .blog-content-data-text{
-  height: 20vh;
+  height: 21vh;
   width: 100%;
   /* background-color: blueviolet; */
   padding: 20px;
+  border-radius: 10px;
 }
 .Blog .blog-main .blog-content-data .blog-content-data-text h2{
   font-size: 24px;
